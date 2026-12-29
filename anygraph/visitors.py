@@ -1,4 +1,5 @@
-from collections import deque, Mapping
+from collections import deque
+from collections.abc import Mapping
 from heapq import heappop, heappush
 from operator import attrgetter
 
