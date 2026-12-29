@@ -924,7 +924,7 @@ class TestDoubleLinkers(unittest.TestCase):
         assert bob.in_cycle()
 
     def test_install_error(self):
-        with self.assertRaises(RuntimeError):
+        with self.assertRaises(ValueError):
             class TestMany(object):
                 nexts = Many(install=True)
                 prevs = Many(install=True)
